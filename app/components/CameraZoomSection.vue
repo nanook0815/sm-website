@@ -15,7 +15,8 @@ const tiles: Tile[] = [
     description:
       'Vor der Kamera natürlich zu sein, ist für viele ungewohnt. Eine entspannte Zusammenarbeit schafft Sicherheit und Raum für echte Momente, klare Bildsprache und Videos mit Persönlichkeit.',
     icon: 'lucide:video',
-    image: '/images/leistungen/video.svg'
+    image: '/images/bts/SM_BTS-videografie-web.jpg',
+    imagePosition: '50% 48%'
   },
   {
     id: 'foto',
@@ -32,7 +33,8 @@ const tiles: Tile[] = [
     description:
       'Im Schnitt entscheidet sich, was hängen bleibt. Mit Rhythmus, Timing und Emotionen wird aus einzelnen Aufnahmen ein stimmiges Ganzes, das eine Geschichte erzählt.',
     icon: 'lucide:clapperboard',
-    image: '/images/leistungen/editing.svg'
+    image: '/images/bts/SM_BTS-editing-web.jpg',
+    imagePosition: '50% 40%'
   },
   {
     id: 'konzeption',
@@ -40,7 +42,8 @@ const tiles: Tile[] = [
     description:
       'Eine starke Geschichte beginnt lange vor dem ersten Bild. In der Konzeption wird aus einem Gedanken eine klare Erzählung, die alles miteinander verbindet und den Betrachter nicht nur mitnimmt, sondern berührt.',
     icon: 'lucide:lightbulb',
-    image: '/images/leistungen/konzeption.svg'
+    image: '/images/bts/SM_BTS-konzeption-web.jpg',
+    imagePosition: '50% 35%'
   }
 ]
 
