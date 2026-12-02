@@ -104,7 +104,21 @@ onUnmounted(() => mobileObserver?.disconnect())
               <p class="mt-1.5 text-sm leading-relaxed text-paper">{{ step.description }}</p>
             </div>
           </template>
-          <div v-else class="p-6">
+          <div v-else class="relative p-6">
+            <Icon
+              v-if="step.icon"
+              :name="step.icon"
+              mode="svg"
+              class="pointer-events-none absolute -right-12 top-1/2 h-40 w-40 -translate-y-1/2 text-[#55452F] [&_*]:[stroke-width:0.75]"
+              aria-hidden="true"
+            />
+            <Icon
+              v-if="step.iconSmall"
+              :name="step.iconSmall"
+              mode="svg"
+              class="pointer-events-none absolute right-12 top-[55%] h-20 w-20 text-[#55452F] [&_*]:fill-ink [&_*]:[stroke-width:0.9]"
+              aria-hidden="true"
+            />
             <span
               class="inline-block w-fit rounded-md border border-ink/15 bg-paper/95 px-2.5 py-1 font-mono text-[11px] font-medium tracking-[0.14em] text-ink"
             >
@@ -180,6 +194,24 @@ onUnmounted(() => mobileObserver?.disconnect())
                 aria-hidden="true"
               ></div>
             </template>
+            <Icon
+              v-else-if="step.icon"
+              :name="step.icon"
+              mode="svg"
+              class="process-icon pointer-events-none absolute -right-20 top-1/2 h-64 w-64 -translate-y-1/2 text-[#55452F] [&_*]:[stroke-width:0.6]"
+              aria-hidden="true"
+            />
+            <Icon
+              v-if="!stepPhotos[step.id] && step.iconSmall"
+              :name="step.iconSmall"
+              mode="svg"
+              class="process-icon pointer-events-none absolute left-2 top-[52%] h-32 w-32 text-[#55452F] [&_*]:fill-ink [&_*]:[stroke-width:0.8]"
+              aria-hidden="true"
+            />
+            <div
+              class="process-shade pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/40 to-transparent"
+              aria-hidden="true"
+            ></div>
             <div class="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-inset ring-line/40 group-focus-visible:ring-2 group-focus-visible:ring-bronze-light" aria-hidden="true"></div>
             <div class="relative flex h-full flex-col justify-between p-6">
               <span
@@ -247,6 +279,23 @@ onUnmounted(() => mobileObserver?.disconnect())
 .process-tile.is-active .process-img {
   transform: scale(1);
 }
+/* Hintergrund-Icons zoomen wie die Fotos leicht heraus; eigene
+   scale-Eigenschaft, damit Tailwinds translate erhalten bleibt. */
+.process-icon {
+  scale: 1.06;
+  transition: scale 800ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.process-tile.is-active .process-icon {
+  scale: 1;
+}
+/* Abdunkeln hinter dem Text, sobald er hochfährt */
+.process-shade {
+  opacity: 0;
+  transition: opacity 460ms ease-out;
+}
+.process-tile.is-active .process-shade {
+  opacity: 1;
+}
 .process-desc {
   display: grid;
   grid-template-rows: 0fr;
@@ -276,6 +325,8 @@ onUnmounted(() => mobileObserver?.disconnect())
   .process-tile,
   .process-badge,
   .process-img,
+  .process-icon,
+  .process-shade,
   .process-desc {
     transition-duration: 1ms;
   }

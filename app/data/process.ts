@@ -3,11 +3,16 @@ export interface ProcessStep {
   index: string
   title: string
   description: string
+  /** Großes Hintergrund-Icon auf den soliden (Nicht-Foto-)Kacheln */
+  icon?: string
+  /** Optionales kleineres Zweit-Icon vor dem großen */
+  iconSmall?: string
 }
 
 export const processSteps: ProcessStep[] = [
   {
     id: 'erstkontakt',
+    icon: 'lucide:mail',
     index: '01',
     title: 'Erstkontakt',
     description:
@@ -22,6 +27,8 @@ export const processSteps: ProcessStep[] = [
   },
   {
     id: 'dreh',
+    icon: 'lucide:clapperboard',
+    iconSmall: 'lucide:camera',
     index: '03',
     title: 'Dreh & Shooting',
     description: 'Vor Ort übernehme ich Technik, Perspektive und Timing, damit du dich auf das Wesentliche konzentrieren kannst.'
@@ -35,6 +42,7 @@ export const processSteps: ProcessStep[] = [
   },
   {
     id: 'ergebnis',
+    icon: 'lucide:circle-play',
     index: '05',
     title: 'Fertiges Ergebnis',
     description:
