@@ -34,6 +34,16 @@
               <Icon name="lucide:check" class="h-4 w-4 shrink-0 text-bronze-light" /> Mit Blick fürs Ganze
             </li>
           </ul>
+          <a
+            href="https://www.instagram.com/chris.steinert.media/"
+            target="_blank"
+            rel="noopener"
+            class="group mt-6 inline-flex items-center gap-2 text-sm text-paper/80 transition-colors hover:text-bronze-light"
+          >
+            <Icon name="lucide:instagram" class="h-4 w-4 shrink-0" />
+            Mehr von mir hinter den Kulissen, aus dem Alltag und was mich gerade bewegt: auf Instagram
+            <Icon name="lucide:arrow-right" class="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5" />
+          </a>
         </div>
       </div>
     </div>
