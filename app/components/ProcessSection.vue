@@ -3,12 +3,12 @@ import { processSteps } from '~/data/process'
 
 const stepPhotos: Partial<Record<string, { src: string; alt: string }>> = {
   konzept: {
-    src: '/images/process/konzept-planung.svg',
-    alt: 'Illustration: Storyboard-Karten für die Konzept- und Planungsphase (Platzhalter)'
+    src: '/images/process/konzept-planung.jpg',
+    alt: 'Chris mit nachdenklichem Blick und Kamera in der Hand'
   },
   feedback: {
-    src: '/images/process/feedback.svg',
-    alt: 'Illustration: Bildschirm mit Feedback-Markierung im Schnitt-Review (Platzhalter)'
+    src: '/images/process/abstimmung.jpg',
+    alt: 'Chris lächelnd mit dem Handy in der Hand'
   }
 }
 
