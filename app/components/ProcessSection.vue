@@ -3,7 +3,7 @@ import { processSteps } from '~/data/process'
 
 const stepPhotos: Partial<Record<string, { src: string; alt: string }>> = {
   konzept: {
-    src: '/images/process/konzept-planung.jpg',
+    src: '/images/process/konzept-planung-2.jpg',
     alt: 'Chris mit nachdenklichem Blick und Kamera in der Hand'
   },
   feedback: {
