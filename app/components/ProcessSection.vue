@@ -119,15 +119,18 @@ onUnmounted(() => mobileObserver?.disconnect())
               class="pointer-events-none absolute right-12 top-[55%] h-20 w-20 text-[#55452F] [&_*]:fill-ink [&_*]:[stroke-width:0.9]"
               aria-hidden="true"
             />
-            <span
-              class="inline-block w-fit rounded-md border border-ink/15 bg-paper/95 px-2.5 py-1 font-mono text-[11px] font-medium tracking-[0.14em] text-ink"
-            >
-              {{ step.index }}
-            </span>
-            <h3 class="mt-3 text-base font-semibold tracking-[-0.01em] text-paper">
-              {{ step.title }}
-            </h3>
-            <p class="mt-2 text-sm leading-relaxed text-paper">{{ step.description }}</p>
+            <!-- relative: Text liegt so über den absolut positionierten Icons -->
+            <div class="relative">
+              <span
+                class="inline-block w-fit rounded-md border border-ink/15 bg-paper/95 px-2.5 py-1 font-mono text-[11px] font-medium tracking-[0.14em] text-ink"
+              >
+                {{ step.index }}
+              </span>
+              <h3 class="mt-3 text-base font-semibold tracking-[-0.01em] text-paper">
+                {{ step.title }}
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-paper">{{ step.description }}</p>
+            </div>
           </div>
         </div>
       </div>
