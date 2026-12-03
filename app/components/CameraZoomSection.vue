@@ -42,7 +42,7 @@ const tiles: Tile[] = [
     description:
       'Eine starke Geschichte beginnt lange vor dem ersten Bild. In der Konzeption wird aus einem Gedanken eine klare Erzählung, die alles miteinander verbindet und den Betrachter nicht nur mitnimmt, sondern berührt.',
     icon: 'lucide:lightbulb',
-    image: '/images/bts/SM_BTS-konzeption-web.jpg',
+    image: '/images/bts/SM_BTS-konzeption-2-web.jpg',
     imagePosition: '50% 35%'
   }
 ]
