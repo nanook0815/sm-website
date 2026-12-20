@@ -1,5 +1,7 @@
 <script setup lang="ts">
 const contactEmail = 'info@steinertmedia.de'
+const phoneDisplay = '0157 30396200'
+const whatsappHref = 'https://wa.me/4915730396200'
 </script>
 
 <template>
@@ -21,6 +23,18 @@ const contactEmail = 'info@steinertmedia.de'
           {{ contactEmail }}
         </a>
       </div>
+
+      <p class="mt-6 text-sm leading-[1.7] text-paper/75">
+        Oder direkt per WhatsApp / Telefon:
+        <a
+          :href="whatsappHref"
+          target="_blank"
+          rel="noopener"
+          class="font-medium text-bronze-light hover:underline"
+        >
+          {{ phoneDisplay }}
+        </a>
+      </p>
     </div>
   </section>
 </template>
