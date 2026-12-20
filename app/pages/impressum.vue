@@ -30,7 +30,11 @@ useHead({
             >info@steinertmedia.de</a
           ><br />
           Telefon:
-          <a href="tel:+4953319058744" class="text-bronze hover:underline">05331 9058744</a>
+          <a href="tel:+4953319058744" class="text-bronze hover:underline">05331 9058744</a><br />
+          Mobil / WhatsApp:
+          <a href="https://wa.me/4915730396200" class="text-bronze hover:underline"
+            >0157 30396200</a
+          >
         </p>
       </section>
 

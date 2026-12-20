@@ -35,7 +35,7 @@ const sections = [
   {
     title: '5. Kontaktaufnahme',
     paragraphs: [
-      'Wenn du mir eine E-Mail schreibst oder mich anrufst, verarbeite ich deine Angaben (z. B. E-Mail-Adresse, Telefonnummer, Name, Inhalt der Nachricht), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um einen Vertrag oder vorvertragliche Maßnahmen geht, sonst Art. 6 Abs. 1 lit. f DSGVO.',
+      'Wenn du mir eine E-Mail oder eine WhatsApp-Nachricht schreibst oder mich anrufst, verarbeite ich deine Angaben (z. B. E-Mail-Adresse, Telefonnummer, Name, Inhalt der Nachricht), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um einen Vertrag oder vorvertragliche Maßnahmen geht, sonst Art. 6 Abs. 1 lit. f DSGVO.',
       'Ich lösche die Daten, sobald deine Anfrage erledigt ist und keine gesetzlichen Aufbewahrungsfristen entgegenstehen.'
     ]
   },
